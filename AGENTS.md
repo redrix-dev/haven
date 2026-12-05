@@ -25,6 +25,11 @@ This file is the quick index. Load the relevant project skill under
 - Keep generated local artifacts out of commits: `dist/`, `test-reports/`,
   `.ota-export/`, `apps/mobile/ios/`, `apps/mobile/android/`,
   Supabase `.temp/`, and Supabase generated test users are local-only.
+- To reclaim disk space from build output, run `npm run clean:builds` (dry run;
+  add `-- --yes` to delete, `-- --deps` for `node_modules` and Pods). It only
+  touches the folders listed in `tooling/scripts/clean-builds.mjs`. If it
+  prints a NEEDS REPAIR block, fix that list with the global `build-cleanup`
+  skill.
 
 ## Skill Index
 
