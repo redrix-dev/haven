@@ -12,8 +12,9 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const lock = JSON.parse(readFileSync(join(root, "package-lock.json"), "utf8"));
 const locked = lock.packages?.["node_modules/supabase"]?.version;
 const ci = readFileSync(join(root, ".github/workflows/ci.yml"), "utf8");
+// Any major of the action: Dependabot bumps it (v1 -> v3 on 2026-11-25).
 const pinned =
-  /uses: supabase\/setup-cli@v1\s+with:[\s\S]*?version: ([0-9.]+)/.exec(
+  /uses: supabase\/setup-cli@v\d+\s+with:[\s\S]*?version: ([0-9.]+)/.exec(
     ci,
   )?.[1];
 
