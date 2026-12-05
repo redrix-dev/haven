@@ -151,7 +151,7 @@
     "livekit-client": "^2.25.0",
     "lucide-solid": "^1.84.0",
     "marked": "^18.3.0",
-    "solid-js": "^1.9.13",
+    "solid-js": "^2.0.4",
     "tailwind-merge": "^3.7.1",
     "virtua": "^0.55.0",
     "zustand": "^5.1.0"
