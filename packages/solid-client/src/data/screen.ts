@@ -7,10 +7,7 @@ import { createSignal } from "solid-js";
  */
 
 export type CommunitySettingsTab =
-  | "overview"
-  | "channels"
-  | "roles"
-  | "invites";
+  "overview" | "channels" | "roles" | "invites";
 
 export type CommunitySettingsOpen = {
   communityId: string;

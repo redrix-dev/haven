@@ -7,11 +7,7 @@ import type { Permission } from "@shared/lib/backend/records";
  */
 
 export type PermissionGroup =
-  | "channels"
-  | "messages"
-  | "members"
-  | "community"
-  | "reports";
+  "channels" | "messages" | "members" | "community" | "reports";
 
 export type PermissionInfo = {
   label: string;

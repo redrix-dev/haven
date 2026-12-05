@@ -266,8 +266,8 @@ function cases() {
           ? [platformCase(tid(1))]
           : [platformCase(tid(3)), platformCase(tid(2))],
     ),
-    loadCase: vi.fn(
-      async (id: string): Promise<CaseFile | null> => caseFile(id),
+    loadCase: vi.fn(async (id: string): Promise<CaseFile | null> =>
+      caseFile(id),
     ),
     setCaseStatus: vi.fn(async () => {}),
     addCaseNote: vi.fn(async () => {}),

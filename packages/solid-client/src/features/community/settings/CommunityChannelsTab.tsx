@@ -23,8 +23,7 @@ type ChannelEditor =
   | { mode: "edit"; channel: Channel };
 
 type CategoryEditor =
-  | { mode: "create" }
-  | { mode: "edit"; category: ChannelCategory };
+  { mode: "create" } | { mode: "edit"; category: ChannelCategory };
 
 type DeleteTarget =
   | { kind: "channel"; channel: Channel }

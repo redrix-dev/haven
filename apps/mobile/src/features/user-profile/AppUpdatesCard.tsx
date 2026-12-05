@@ -92,8 +92,7 @@ export default function AppUpdatesCard() {
   const configuredChannel =
     (
       Constants.expoConfig?.updates as
-        | { requestHeaders?: Record<string, string | undefined> }
-        | undefined
+        { requestHeaders?: Record<string, string | undefined> } | undefined
     )?.requestHeaders?.["expo-channel-name"] ?? "production";
   const channel = currentlyRunning.channel ?? configuredChannel;
 

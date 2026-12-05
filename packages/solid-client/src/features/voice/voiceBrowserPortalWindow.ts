@@ -104,9 +104,9 @@ function preparePortalDocument(child: Window): PreparedPortalDocument | null {
 
 function syncDocumentShell(doc: Document) {
   for (const node of Array.from(document.head.children)) {
-    if (
-      !(node instanceof HTMLLinkElement || node instanceof HTMLStyleElement)
-    ) {
+    if (!(
+      node instanceof HTMLLinkElement || node instanceof HTMLStyleElement
+    )) {
       continue;
     }
     doc.head.appendChild(node.cloneNode(true));

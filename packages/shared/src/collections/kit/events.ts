@@ -19,8 +19,7 @@ export type Ignored = { readonly ignored: string };
 
 export type EventTable = {
   readonly [Name in HavenEventName]:
-    | ((payload: HavenEventMap[Name]) => void)
-    | Ignored;
+    ((payload: HavenEventMap[Name]) => void) | Ignored;
 };
 
 /**

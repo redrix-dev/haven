@@ -21,8 +21,7 @@ export function playMobileVoiceSound(
 ): Promise<boolean> {
   return playVoiceSound(event, settings, async (action, volume) => {
     const native = NativeModules.HavenVoiceSounds as
-      | { play: (uri: string, volume: number) => Promise<void> }
-      | undefined;
+      { play: (uri: string, volume: number) => Promise<void> } | undefined;
     if (!native) throw new Error("Voice sounds need a native rebuild.");
     const asset = await Asset.fromModule(sources[action]).downloadAsync();
     await native.play(asset.localUri ?? asset.uri, volume);
