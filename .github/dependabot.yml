@@ -24,6 +24,12 @@ updates:
     groups:
       root-minor-and-patch:
         update-types: ["minor", "patch"]
+    ignore:
+      # virtua 0.56 requires solid-js >=2.0; Haven is on Solid 1. `npm ci`
+      # accepts the lockfile anyway, but Vercel's `npm install` fails with
+      # ERESOLVE. Lift this with the Solid 2 migration.
+      - dependency-name: "virtua"
+        versions: [">=0.56.0"]
 
   # ── Mobile app (Expo / React Native) — a live release surface ──
   # Group the small stuff; let majors (Expo SDK, metro, etc.) land one at a

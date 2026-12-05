@@ -152,7 +152,7 @@
     "marked": "^18.3.0",
     "solid-js": "^1.9.13",
     "tailwind-merge": "^3.7.1",
-    "virtua": "^0.56.0",
+    "virtua": "^0.55.0",
     "zustand": "^5.1.0"
   },
   "allowScripts": {
