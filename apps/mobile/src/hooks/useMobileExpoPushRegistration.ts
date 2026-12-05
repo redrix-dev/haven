@@ -83,8 +83,7 @@ export function useMobileExpoPushRegistration(
         const projectId =
           (
             Constants.expoConfig?.extra as
-              | { eas?: { projectId?: string } }
-              | undefined
+              { eas?: { projectId?: string } } | undefined
           )?.eas?.projectId ??
           (Constants as { easConfig?: { projectId?: string } }).easConfig
             ?.projectId;

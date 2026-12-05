@@ -9,11 +9,7 @@ import { OverviewSection } from "./OverviewSection";
 import { RolesSection } from "./RolesSection";
 
 export type SettingsTab =
-  | "overview"
-  | "channels"
-  | "roles"
-  | "members"
-  | "invites";
+  "overview" | "channels" | "roles" | "members" | "invites";
 
 const LABELS: Record<SettingsTab, string> = {
   overview: "Overview",

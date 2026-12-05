@@ -103,12 +103,7 @@ export type VoiceSessionControllerActions = {
 };
 
 export type VoiceConnectionPhase =
-  | "idle"
-  | "connecting"
-  | "connected"
-  | "switching"
-  | "disconnecting"
-  | "error";
+  "idle" | "connecting" | "connected" | "switching" | "disconnecting" | "error";
 
 export type VoiceKickPayload = {
   targetUserId: string;
@@ -119,11 +114,7 @@ export type VoiceKickPayload = {
 };
 
 export type VoiceRealtimeStatus =
-  | "SUBSCRIBED"
-  | "CHANNEL_ERROR"
-  | "TIMED_OUT"
-  | "CLOSED"
-  | string;
+  "SUBSCRIBED" | "CHANNEL_ERROR" | "TIMED_OUT" | "CLOSED" | string;
 
 export type VoiceRealtimeEventPayload = {
   payload?: unknown;

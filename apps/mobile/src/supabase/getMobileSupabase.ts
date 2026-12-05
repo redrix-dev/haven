@@ -14,8 +14,7 @@ export type MobileSupabaseConfig = {
 
 export function resolveMobileSupabaseConfig(): MobileSupabaseConfig {
   const extra = Constants.expoConfig?.extra as
-    | { supabaseUrl?: string; supabaseAnonKey?: string }
-    | undefined;
+    { supabaseUrl?: string; supabaseAnonKey?: string } | undefined;
 
   // OTA bundles may launch with a custom manifest that omits `extra`, so keep a
   // compile-time fallback using Expo's EXPO_PUBLIC env inlining.

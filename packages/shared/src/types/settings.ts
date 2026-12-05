@@ -7,9 +7,7 @@ export type NotificationAudioSettings = {
 };
 
 export type VoiceTransmissionMode =
-  | "voice_activity"
-  | "push_to_talk"
-  | "open_mic";
+  "voice_activity" | "push_to_talk" | "open_mic";
 
 export type VoicePushToTalkBinding = {
   code: string;

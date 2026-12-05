@@ -15,12 +15,7 @@ export function chatSurfaceLayoutTimestamp(): string {
 }
 
 export type ChatSurfaceKeyboardPhase =
-  | "willShow"
-  | "didShow"
-  | "willHide"
-  | "didHide"
-  | "interactive"
-  | "move";
+  "willShow" | "didShow" | "willHide" | "didHide" | "interactive" | "move";
 
 /** RNKC: max(blankSpace, keyboardPadding + extraContentPadding) — blankSpace removed in app code. */
 export function computeRnkcEffectiveBottomPadding(input: {

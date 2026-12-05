@@ -1,11 +1,7 @@
 import type { ImageSourcePropType } from "react-native";
 
 export type MobileOnboardingMockKind =
-  | "home"
-  | "channels"
-  | "profile"
-  | "voice"
-  | "alpha";
+  "home" | "channels" | "profile" | "voice" | "alpha";
 
 export type MobileOnboardingCard = {
   id: string;

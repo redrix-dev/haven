@@ -1,10 +1,5 @@
 export type VoiceSoundEvent =
-  | "join"
-  | "leave"
-  | "mute"
-  | "unmute"
-  | "deafen"
-  | "undeafen";
+  "join" | "leave" | "mute" | "unmute" | "deafen" | "undeafen";
 export type VoiceSoundSettings = { enabled: boolean; volume: number };
 export const defaultVoiceSoundSettings = (): VoiceSoundSettings => ({
   enabled: true,

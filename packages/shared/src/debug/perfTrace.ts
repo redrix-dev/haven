@@ -19,11 +19,7 @@
  */
 
 export type PerfKind =
-  | "mark"
-  | "span"
-  | "summary"
-  | "summary-top"
-  | "summary-persist";
+  "mark" | "span" | "summary" | "summary-top" | "summary-persist";
 
 export type PerfFields = Record<string, string | number | boolean>;
 

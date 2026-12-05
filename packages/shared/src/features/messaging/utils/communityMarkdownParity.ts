@@ -328,8 +328,7 @@ function stabilizeSpoilerDelimiters(value: string): string {
 }
 
 export type SpoilerSegment =
-  | { kind: "markdown"; value: string }
-  | { kind: "spoiler"; value: string };
+  { kind: "markdown"; value: string } | { kind: "spoiler"; value: string };
 
 /**
  * Splits markdown on non-nested `||spoiler||` regions for legacy rendering parity with mobile.
